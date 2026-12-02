@@ -315,6 +315,16 @@ code {
   max-height:15vh;
 }
 
+/* Homepage column headers: same size and shape regardless of the photo */
+#notes-entry-container-home .img-blend {
+  display: block;
+  width: 100%;
+  height: 180px;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
 .padding-bb {
   padding-bottom: 5px;
   padding-top: 0px;
